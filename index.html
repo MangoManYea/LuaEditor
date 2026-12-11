@@ -72,31 +72,31 @@
     base: 'vs-dark',
     inherit: true,
     rules: [
-        { token: 'identifier',  foreground: 'e0e0e0' },  // Soft white — neutral base
-        { token: 'operator',    foreground: '89d4f5' },  // Ice blue — clean, readable
-        { token: 'global',      foreground: 'c792ea' },  // Violet — stands out from identifiers
-        { token: 'keyword',     foreground: '5b9cf6' },  // Bright blue — pops without being harsh
-        { token: 'comment',     foreground: '546e7a' },  // Muted slate — clearly secondary
-        { token: 'number',      foreground: 'f78c6c' },  // Soft orange — instantly distinct
-        { token: 'string',      foreground: 'a5e075' },  // Muted green — classic, readable
-        { token: 'delimiter',   foreground: '7c8fa6' },  // Desaturated blue-grey — recedes naturally
+        { token: 'identifier',  foreground: 'f0d9e0' },  // Soft blush white - neutral base
+        { token: 'operator',    foreground: 'f5a3c0' },  // Light rose - clean, readable
+        { token: 'global',      foreground: 'e46bb0' },  // Orchid pink - stands out from identifiers
+        { token: 'keyword',     foreground: 'ff4f8b' },  // Hot rose - pops without being harsh
+        { token: 'comment',     foreground: '7d4d5d' },  // Muted dusty mauve - clearly secondary
+        { token: 'number',      foreground: 'ffa57d' },  // Peachy coral - instantly distinct
+        { token: 'string',      foreground: 'ffc2d4' },  // Pale pink - soft and readable
+        { token: 'delimiter',   foreground: '9c6578' },  // Desaturated rose-grey - recedes naturally
     ],
     colors: {
-        'editor.background':                    '#0C0C0C',
-        'editor.lineHighlightBackground':       '#1a1a1a',
-        'editorGutter.background':              '#0C0C0C',
-        'editor.selectionBackground':           '#2d4a6e',
-        'editor.foreground':                    '#e0e0e0',
-        'editorCursor.foreground':              '#89d4f5',
-        'editorLineNumber.foreground':          '#3d5060',
-        'editorLineNumber.activeForeground':    '#7c8fa6',
-        'editorSuggestWidget.background':       '#131313',
-        'editorSuggestWidget.foreground':       '#e0e0e0',
-        'editorSuggestWidget.selectedBackground':'#1e3150',
-        'editorSuggestWidget.highlightForeground': '#89d4f5',
-        'editorSuggestWidget.border':           '#1e3150'
+        'editor.background':                    '#0F080B',
+        'editor.lineHighlightBackground':       '#1e0f15',
+        'editorGutter.background':              '#0F080B',
+        'editor.selectionBackground':           '#5c2339',
+        'editor.foreground':                    '#f0d9e0',
+        'editorCursor.foreground':              '#ff7aa8',
+        'editorLineNumber.foreground':          '#5c3643',
+        'editorLineNumber.activeForeground':    '#c47b96',
+        'editorSuggestWidget.background':       '#180b11',
+        'editorSuggestWidget.foreground':       '#f0d9e0',
+        'editorSuggestWidget.selectedBackground':'#3d1627',
+        'editorSuggestWidget.highlightForeground': '#ff7aa8',
+        'editorSuggestWidget.border':           '#3d1627'
     }
-				});
+});
 				
 				editor = monaco.editor.create(document.getElementById('container'), {
 					value: [
